@@ -7,7 +7,7 @@ export interface Deputado {
     idLegislatura: string,
     siglaPartido: string,
     siglaUf: string,
-  
-    urlFoto: string
+    urlFoto: string,
+    valorLiquido: number
 
 }

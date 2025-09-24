@@ -1,4 +1,4 @@
-import { inject, Injectable } from '@angular/core';
+import { inject , Injectable } from '@angular/core';
 import { Deputado } from './deputado';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
@@ -15,5 +15,9 @@ export class DeputadoService {
   getDeputados(): Observable<any> {
     return this.http.get(
       `${this.APIURL}/deputados?ordem=ASC&ordenarPor=nome`)
+  }
+
+  getDespesasbyId(id: number){
+    return this.http.get(`${this.APIURL}/deputados/${id}/despesas?ordem=ASC&ordenarPor=valorLiquido`)
   }
 }

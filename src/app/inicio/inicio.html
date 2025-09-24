@@ -1,5 +1,10 @@
-@for(dep of deputados; track dep.id) {
-    <p><strong>{{dep.nome}}</strong></p>
-    <p><img [src]="dep.urlFoto" alt=""></p>
-    <p>{{dep.siglaPartido}} - {{dep.siglaUf}}</p>
-}
+<div class="container">
+    @for(dep of deputados; track dep.id) {
+    <div class="deputado">
+        <p><strong>{{dep.nome}}</strong></p>
+        <p><img class="foto" [src]="dep.urlFoto" alt=""></p>
+        <p>{{dep.siglaPartido}} - {{dep.siglaUf}}</p>
+        <p>{{dep.id}}</p>
+    </div>
+    }
+</div>
